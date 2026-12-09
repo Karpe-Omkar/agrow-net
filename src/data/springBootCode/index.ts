@@ -1,0 +1,33 @@
+import type { CodeFile } from "./types";
+import { POM_XML } from "./pomXml";
+import { APPLICATION_YML } from "./applicationYml";
+import { SCHEMA_SQL } from "./schemaSql";
+import { USER_ENTITY, QUESTION_ENTITY } from "./entities";
+import { JWT_TOKEN_PROVIDER, SECURITY_CONFIG } from "./security";
+import { EMAIL_SERVICE } from "./services";
+import { AUTH_CONTROLLER, QUESTION_CONTROLLER } from "./controllers";
+import { DOCKER_COMPOSE } from "./deployment";
+
+export const SPRING_BOOT_PROJECT_FILES: CodeFile[] = [
+  POM_XML,
+  APPLICATION_YML,
+  SCHEMA_SQL,
+  USER_ENTITY,
+  QUESTION_ENTITY,
+  JWT_TOKEN_PROVIDER,
+  SECURITY_CONFIG,
+  EMAIL_SERVICE,
+  AUTH_CONTROLLER,
+  QUESTION_CONTROLLER,
+  DOCKER_COMPOSE,
+];
+
+export const SPRING_BOOT_FILES_BY_CATEGORY: Record<string, CodeFile[]> = {
+  CONFIG: [POM_XML, APPLICATION_YML],
+  DATABASE: [SCHEMA_SQL],
+  ENTITY: [USER_ENTITY, QUESTION_ENTITY],
+  SECURITY: [JWT_TOKEN_PROVIDER, SECURITY_CONFIG],
+  SERVICE: [EMAIL_SERVICE],
+  CONTROLLER: [AUTH_CONTROLLER, QUESTION_CONTROLLER],
+  DEPLOYMENT: [DOCKER_COMPOSE],
+};
