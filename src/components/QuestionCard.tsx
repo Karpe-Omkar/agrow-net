@@ -14,6 +14,7 @@ import {
   Seed,
   MessageCircle,
   ChevronRight,
+  Sprout,
 } from "lucide-react";
 
 const CATEGORY_ICONS: Record<string, React.ElementType> = {
@@ -21,7 +22,7 @@ const CATEGORY_ICONS: Record<string, React.ElementType> = {
   SOIL_AND_NUTRIENTS: Leaf,
   IRRIGATION: Droplets,
   WEATHER_DAMAGE: Sun,
-  SEEDS_AND_SOWING: Seed,
+  SEEDS_AND_SOWING: Sprout,
 };
 
 const CATEGORY_LABELS: Record<string, string> = {

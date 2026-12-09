@@ -18,7 +18,7 @@ import {
   Leaf,
   Droplets,
   Sun,
-  Seed,
+  Sprout,
   AlertTriangle,
   Image as ImageIcon,
   Upload,
@@ -29,7 +29,7 @@ const CATEGORY_OPTIONS: { value: Question["category"]; label: string; icon: Reac
   { value: "SOIL_AND_NUTRIENTS", label: "Soil & Nutrients", icon: Leaf },
   { value: "IRRIGATION", label: "Irrigation & Water", icon: Droplets },
   { value: "WEATHER_DAMAGE", label: "Weather Damage", icon: Sun },
-  { value: "SEEDS_AND_SOWING", label: "Seeds & Sowing", icon: Seed },
+  { value: "SEEDS_AND_SOWING", label: "Seeds & Sowing", icon: Sprout },
 ];
 
 const URGENCY_OPTIONS: { value: Question["urgency"]; label: string; color: string }[] = [

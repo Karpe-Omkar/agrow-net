@@ -19,6 +19,7 @@ import {
   Seed,
   Clock,
   RefreshCw,
+  Sprout,
 } from "lucide-react";
 
 const CATEGORY_FILTERS: { value: string; label: string; icon: React.ElementType }[] = [
@@ -27,7 +28,7 @@ const CATEGORY_FILTERS: { value: string; label: string; icon: React.ElementType 
   { value: "SOIL_AND_NUTRIENTS", label: "Soil & Nutrients", icon: Leaf },
   { value: "IRRIGATION", label: "Irrigation & Water", icon: Droplets },
   { value: "WEATHER_DAMAGE", label: "Weather Damage", icon: Sun },
-  { value: "SEEDS_AND_SOWING", label: "Seeds & Sowing", icon: Seed },
+  { value: "SEEDS_AND_SOWING", label: "Seeds & Sowing", icon: Sprout },
 ];
 
 const STATUS_FILTERS: { value: string; label: string }[] = [
