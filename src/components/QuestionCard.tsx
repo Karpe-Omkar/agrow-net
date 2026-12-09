@@ -11,7 +11,6 @@ import {
   AlertTriangle,
   Droplets,
   Sun,
-  Seed,
   MessageCircle,
   ChevronRight,
   Sprout,

@@ -16,7 +16,6 @@ import {
   AlertTriangle,
   Droplets,
   Sun,
-  Seed,
   Clock,
   RefreshCw,
   Sprout,

@@ -8,12 +8,11 @@ import {
   Stethoscope,
   ShieldCheck,
   Leaf,
-  FlaskConical,
   Clock,
   Star,
   MessageCircle,
   ThumbsUp,
-  Flask,
+  TestTube,
 } from "lucide-react";
 
 interface ExpertSolutionCardProps {
@@ -77,7 +76,7 @@ export const ExpertSolutionCard: React.FC<ExpertSolutionCardProps> = ({
 
           <div>
             <h3 className="text-xs font-semibold text-emerald-900 mb-2 flex items-center gap-1.5 text-emerald-800">
-              <Flask className="w-3 h-3" />
+              <TestTube className="w-3 h-3" />
               Treatment Plan
             </h3>
             <p className="text-emerald-700 text-sm leading-relaxed">
